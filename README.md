@@ -37,19 +37,18 @@
 
 ## `▚ 01` &nbsp; ENGINEERING &amp; LOGIC
 
-Software Engineering student at **Cardiff Metropolitan University**. I live in the seam between cold technical logic and loud, dark creative output — and I build in both directions.
+Software Engineer. I live in the seam between cold technical logic and loud, dark creative output — and I build in both directions.
 
 ```ts
 const vima = {
-  role:      "Software Engineering Student",
-  school:    "Cardiff Metropolitan University",
+  role:      "Software Engineer/ Game Modder",
+  org:       "THE VOID",
   building:  ["FiveM Lua systems", "automation", "game mechanics"],
   alias:     "VØIDVIMA",
   motto:     "Embrace the nothing. Become everything.",
 };
 ```
 
-- 🎓 &nbsp;**Education** — Cardiff Met
 - 🩸 &nbsp;**FiveM Development** — custom Lua scripts &amp; game mechanics
 - ⚡ &nbsp;**Focus** — high-performance automation and game scripting
 

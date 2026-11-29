@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=900&color=E10600&center=true&vCenter=true&width=560&lines=SOFTWARE+ENGINEERING+STUDENT;MUSIC+PRODUCER+%2F%2F+V%C3%98IDVIMA;PHONK+%26+SYNTHWAVE+ARCHITECT;FIVEM+SCRIPT+DEVELOPER;SIGNAL+LOST.+SIGNAL+FOUND." alt="" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=900&color=E10600&center=true&vCenter=true&width=560&lines=SOFTWARE+ENGINEER;MUSIC+PRODUCER+%2F%2F+V%C3%98IDVIMA;PHONK+%26+SYNTHWAVE+ARCHITECT;FIVEM+SCRIPT+DEVELOPER;SIGNAL+LOST.+SIGNAL+FOUND." alt="" />
 </p>
 
 <p align="center">
